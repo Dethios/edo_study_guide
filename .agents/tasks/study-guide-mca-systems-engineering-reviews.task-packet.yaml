@@ -70,7 +70,7 @@ selected_roles:
   - main_router
   - implementer
   - reviewer
-model_recommendation: Use the repo default model; GPT-5.5 is suitable if the runtime requires an explicit model for source-sensitive doctrine editing.
+model_recommendation: Use the repo default model; GPT-6.3 Astra is suitable if the runtime requires an explicit model for source-sensitive doctrine editing.
 reasoning_recommendation: high
 allowed_tools:
   - read

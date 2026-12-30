@@ -3,7 +3,7 @@
 ## Recommended Codex invocation
 
 ```bash
-codex --model gpt-5.5
+codex --model gpt-6.3-astra
 ```
 
 ## Reasoning effort
